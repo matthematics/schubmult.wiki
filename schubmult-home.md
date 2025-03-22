@@ -11,7 +11,7 @@ This is a package for multiplying Schubert polynomials of various types, specifi
 ## schubmult_yz
 ```
 usage: schubmult_yz [-h] [-np] [--code] [--mult MULT [MULT ...]] [--coprod] [--display-positive] [--optimizer-message]
-                    [--down] [-nc] [--same-var] [--expand] [--norep] [--no-flush]
+                    [--down] [-nc] [--same-var] [--expand]
                     hypthen-separated list of perms [hypthen-separated list of perms ...]
 
 Compute coefficients of product of double Schubert polynomials in different sets of coefficient variables
@@ -35,8 +35,6 @@ options:
   -nc, --no-check       Do not check if positive result matches the original
   --same-var            Even though script is yz, use y for both coefficient variables
   --expand              Expand the output rather than leaving it as originally computed (slow)
-  --norep               Do not replace * and ** with space and ^
-  --no-flush
 
 Example:
         schubmult_yz 5 1 7 3 2 6 4 - 2 1 6 3 5 4 [ --display-positive]
