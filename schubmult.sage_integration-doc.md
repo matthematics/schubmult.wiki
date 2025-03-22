@@ -82,10 +82,6 @@ is_quantum to True.
 
 - `FastDoubleSchubertPolynomialRing_xbasis` - Basis element generator of the quantum ring
 
-<a id="schubmult.sage_integration._fast_schubert_polynomial_ring"></a>
-
-# schubmult.sage\_integration.\_fast\_schubert\_polynomial\_ring
-
 <a id="schubmult.sage_integration._fast_schubert_polynomial_ring.FastSchubertPolynomialRing"></a>
 
 #### FastSchubertPolynomialRing
